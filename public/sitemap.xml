@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://japanesebalm.store/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://japanesebalm.store/assets/aistudio/download__31__559eb422.png</image:loc>
+      <image:title>Japanese Instant Pain Relief Soothing Massage Gel in Pakistan (50g Jar and Box)</image:title>
+      <image:caption>Japanese Balm 50g gold-cap jar and protective box for soothing topical massage</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://japanesebalm.store/assets/aistudio/Cosmetic_jar_on_wood_log_2K_20261015151916_a08bdba0.jpg</image:loc>
+      <image:title>Japanese Balm 50g Botanical Wood Showcase</image:title>
+      <image:caption>50g sealed jar of Japanese Balm Soothing Massage Gel formulated with menthol, camphor, and eucalyptus oil</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://japanesebalm.store/src/assets/images/knee_massage_lifestyle_1796909450231.jpg</image:loc>
+      <image:title>Knee and Joint Circular Massage Guide</image:title>
+      <image:caption>Gentle circular topical application of soothing massage gel on knee and legs</image:caption>
+    </image:image>
+  </url>
+</urlset>

@@ -1,0 +1,19 @@
+Japanese Balm website - Netlify deployment
+
+IMPORTANT: This is a React + Vite project. Do NOT upload only index.html or drag the source folder into Netlify's manual deploy area.
+
+Recommended deployment:
+1. Extract this ZIP on your computer.
+2. Create a new GitHub repository (or use an existing empty repository).
+3. Upload all files and folders from this extracted project to the repository root. Make sure package.json, index.html, vite.config.ts, src/, and public/ are at the root.
+4. In Netlify, choose Add new site > Import an existing project > GitHub.
+5. Select that repository.
+6. Build settings should be:
+   Build command: npm run build
+   Publish directory: dist
+   Base directory: leave blank
+7. Click Deploy site and wait for the build to finish.
+
+This ZIP includes netlify.toml with these settings, so Netlify should detect them automatically.
+
+If the site still shows blank after deploy, open Netlify > Deploys > latest deploy > Deploy log and share the first red error message.

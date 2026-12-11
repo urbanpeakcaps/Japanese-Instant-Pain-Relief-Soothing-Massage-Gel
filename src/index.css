@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "Manrope", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-forest: #172D28;
+  --color-deep-green: #10231E;
+  --color-ivory: #F5F2E9;
+  --color-crimson: #B92D39;
+  --color-gold: #BDA16F;
+  --color-sage: #E2E9DF;
+  --color-charcoal: #242824;
+  --color-muted: #667068;
+  --color-hairline: #D8DDD4;
+  --color-whatsapp: #25D366;
+}
+
+@layer base {
+  html {
+    font-family: "Manrope", system-ui, sans-serif;
+    background-color: #F5F2E9;
+    color: #242824;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Playfair Display", Georgia, serif;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #BDA16F;
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle apothecary paper grain texture */
+.bg-grain {
+  background-image: radial-gradient(rgba(23, 45, 40, 0.035) 1px, transparent 0);
+  background-size: 16px 16px;
+}
+
+.bg-grain-dark {
+  background-image: radial-gradient(rgba(245, 242, 233, 0.045) 1px, transparent 0);
+  background-size: 18px 18px;
+}
+
+/* Vertical editorial text accent */
+.writing-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+/* Smooth animated nav underline */
+.nav-link-underline {
+  position: relative;
+}
+
+.nav-link-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 1px;
+  background-color: #172D28;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.nav-link-underline:hover::after,
+.nav-link-underline:focus-visible::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
